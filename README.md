@@ -1,7 +1,7 @@
 ## Hi 😄
 
 - I'm a Software Engineer at Red Hat.
-- A maintainer nmstate - declarative network config tool for linux, written
+- A maintainer of nmstate - declarative network config tool for linux, written
   in Rust.
 - Interested in systems software in general.
 - Honestly, I enjoy touching grass more
